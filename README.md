@@ -47,6 +47,8 @@
 - **[Khalas](https://github.com/mohame1aaaarh/Khalas)**: إدارة مهام بـ Flutter و Supabase، وبيانات كل مستخدم معزولة بـ Row Level Security.
 - **[Weather App](https://github.com/mohame1aaaarh/weather-app-riverpod)**: تطبيق طقس بـ Flutter على Open-Meteo، بحالات تحميل وخطأ واختبارات.
 
+<img src="https://raw.githubusercontent.com/mohame1aaaarh/weather-app-riverpod/main/docs/screenshots/data_state.png" alt="Weather App screenshot" width="300">
+
 ---
 
 ## 💼 الخبرة
@@ -115,6 +117,8 @@ An assistant for students of the Faculty of Artificial Intelligence that answers
 
 - **[Khalas](https://github.com/mohame1aaaarh/Khalas)**: task management with Flutter and Supabase, where each user's data is isolated with Row Level Security.
 - **[Weather App](https://github.com/mohame1aaaarh/weather-app-riverpod)**: a Flutter weather app on Open-Meteo, with loading and error states and tests.
+
+<img src="https://raw.githubusercontent.com/mohame1aaaarh/weather-app-riverpod/main/docs/screenshots/data_state.png" alt="Weather App screenshot" width="300">
 
 ### 💼 Experience
 
