@@ -33,7 +33,6 @@
 ### wesal-ai (مشروع فريق)
 تطبيق بيترجم لغة الإشارة لكلام. شغلي فيه تجهيز بيانات الكلمات وتقسيم Subject-Disjoint، مع اختبارات قبل الدمج.
 `Python` `Computer Vision` `OpenCV`
-[المستودع](https://github.com/Abdallah-Nabil2006/wesal-ai)
 
 ### KFS AI Assistant
 مساعد لطلاب كلية الذكاء الاصطناعي، بيجاوب من اللائحة الرسمية للكلية.
@@ -106,7 +105,6 @@ A research assistant built on Agno and Chainlit: it searches ArXiv, Wikipedia an
 #### wesal-ai (team project)
 An app that translates sign language into speech. My part was preparing the word data and the Subject-Disjoint split, with testing before merging.
 `Python` `Computer Vision` `OpenCV`
-[Repository](https://github.com/Abdallah-Nabil2006/wesal-ai)
 
 #### KFS AI Assistant
 An assistant for students of the Faculty of Artificial Intelligence that answers from the college's official bylaws.
