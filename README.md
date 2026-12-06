@@ -11,7 +11,7 @@
 
 ## 🏅 الشهادة
 
-**Advanced Learning Algorithms** — Stanford Online و DeepLearning.AI على Coursera، أغسطس 2026، 34 ساعة.
+**Advanced Learning Algorithms** من Stanford Online و DeepLearning.AI على Coursera، أغسطس 2026، 34 ساعة.
 [اعرض الشهادة](https://coursera.org/share/45c44d2c5c5bb5a4363dc6b23a508023)
 
 - بناء وتدريب شبكة عصبية بـ TensorFlow للتصنيف متعدد الفئات
@@ -53,7 +53,8 @@
 
 ## 💼 الخبرة
 
-**Operating Partner (L1)، We The Flywheel** — عن بعد، من نوفمبر 2026
+**Operating Partner (L1) في We The Flywheel**، عن بعد، من نوفمبر 2026.
+
 إدارة وتسليم مهام المواقع والمحتوى بالاعتماد على وكلاء ذكاء اصطناعي: توجيههم، مراجعة شغلهم، وتسليم النتائج.
 
 ---
